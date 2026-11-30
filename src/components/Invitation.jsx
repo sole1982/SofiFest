@@ -59,7 +59,7 @@ const contactWhatsAppUrl =
  `https://wa.me/5493644100884?text=${encodeURIComponent(contactMessage)}`;
 
 const mapUrlReception =
-  "https://www.google.com/maps/search/?api=1&query=Celebraciones+Argento+Cristal,+Envigado,+Antioquia";
+  "https://maps.app.goo.gl/SuAiay67fdevYa896";
 
 const mapEmbedUrlReception =
   "https://maps.app.goo.gl/dnYopxGg1BpoUKJJ6";
